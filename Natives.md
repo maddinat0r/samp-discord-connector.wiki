@@ -3,28 +3,25 @@
 ## [Channels](Natives-(Channels))
 * [DCC_Channel:DCC_FindChannelByName](Natives-(Channels)#DCC_Channel:DCC_FindChannelByName)
 * [DCC_Channel:DCC_FindChannelById](Natives-(Channels)#DCC_Channel:DCC_FindChannelById)
-
 * [DCC_GetChannelId](Natives-(Channels)#DCC_GetChannelType)
 * [DCC_GetChannelType](Natives-(Channels)#DCC_GetChannelType)
 * [DCC_GetChannelGuild](Natives-(Channels)#DCC_GetChannelGuild)
 * [DCC_GetChannelName](Natives-(Channels)#DCC_GetChannelName)
 * [DCC_GetChannelTopic](Natives-(Channels)#DCC_GetChannelTopic)
-
 * [DCC_SendChannelMessage](Natives-(Channels)#DCC_SendChannelMessage)
 
 ## [Users](Natives-(Users))
-* DCC_User:DCC_FindUserByName(const user_name[], const user_discriminator[]);
-* DCC_User:DCC_FindUserById(const user_id[]);
-
-* DCC_GetUserId(DCC_User:user, dest[], max_size = sizeof dest);
-* DCC_GetUserName(DCC_User:user, dest[], max_size = sizeof dest);
-* DCC_GetUserDiscriminator(DCC_User:user, dest[], max_size = sizeof dest);
-* DCC_GetUserEmail(DCC_User:user, dest[], max_size = sizeof dest);
-* DCC_IsUserBot(DCC_User:user, &bool:is_bot);
-* DCC_IsUserVerified(DCC_User:user, &bool:is_verified);
+* [DCC_FindUserByName](Natives-(Users)#DCC_FindUserByName)
+* [DCC_FindUserById](Natives-(Users)#DCC_FindUserById)
+* [DCC_GetUserId](Natives-(Users)#DCC_GetUserId)
+* [DCC_GetUserName](Natives-(Users)#DCC_GetUserName)
+* [DCC_GetUserDiscriminator](Natives-(Users)#DCC_GetUserDiscriminator)
+* [DCC_GetUserEmail](Natives-(Users)#DCC_GetUserEmail)
+* [DCC_IsUserBot](Natives-(Users)#DCC_IsUserBot)
+* [DCC_IsUserVerified](Natives-(Users)#DCC_IsUserVerified)
 
 ## [Roles](Natives-(Roles))
-* DCC_Role:DCC_FindRoleById(const role_id[]);
+* DCC_Role:DCC_FindRoleById
 
 * DCC_GetRoleId(DCC_Role:role, dest[], max_size = sizeof dest);
 * DCC_GetRoleName(DCC_Role:role, dest[], max_size = sizeof dest);
