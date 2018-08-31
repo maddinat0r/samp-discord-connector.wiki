@@ -21,29 +21,29 @@
 * [DCC_IsUserVerified](Natives-(Users)#DCC_IsUserVerified)
 
 ## [Roles](Natives-(Roles))
-* [DCC_FindRoleById]#DCC_FindRoleById)
-* [DCC_GetRoleId]#DCC_GetRoleId)
-* [DCC_GetRoleName]#DCC_GetRoleName)
-* [DCC_GetRoleColor]#DCC_GetRoleColor)
-* [DCC_GetRoleColour]#DCC_GetRoleColour)
-* [DCC_GetRolePermissions]#DCC_GetRolePermissions)
-* [DCC_IsRoleHoist]#DCC_IsRoleHoist)
-* [DCC_IsRoleMentionable]#DCC_IsRoleMentionable)
+* [DCC_FindRoleById](Natives-(Roles)#DCC_FindRoleById)
+* [DCC_GetRoleId](Natives-(Roles)#DCC_GetRoleId)
+* [DCC_GetRoleName](Natives-(Roles)#DCC_GetRoleName)
+* [DCC_GetRoleColor](Natives-(Roles)#DCC_GetRoleColor)
+* [DCC_GetRoleColour](Natives-(Roles)#DCC_GetRoleColour)
+* [DCC_GetRolePermissions](Natives-(Roles)#DCC_GetRolePermissions)
+* [DCC_IsRoleHoist](Natives-(Roles)#DCC_IsRoleHoist)
+* [DCC_IsRoleMentionable](Natives-(Roles)#DCC_IsRoleMentionable)
 
 ## [Guilds](Natives-(Guilds))
 * [DCC_FindGuildByName](Natives-(Guilds)#DCC_FindGuildByName)
 * [DCC_FindGuildById](Natives-(Guilds)#DCC_FindGuildById)
-* DCC_GetGuildId(DCC_Guild:guild, dest[], max_size = sizeof dest);
-* DCC_GetGuildName(DCC_Guild:guild, dest[], max_size = sizeof dest);
-* DCC_GetGuildOwnerId(DCC_Guild:guild, dest[], max_size = sizeof dest);
-* DCC_GetGuildRole(DCC_Guild:guild, offset, &DCC_Role:role);
-* DCC_GetGuildRoleCount(DCC_Guild:guild, &count);
-* DCC_GetGuildMember(DCC_Guild:guild, offset, &DCC_User:user);
-* DCC_GetGuildMemberCount(DCC_Guild:guild, &count);
-* DCC_GetGuildMemberNickname(DCC_Guild:guild, DCC_User:user, dest[], max_size = sizeof dest);
-* DCC_GetGuildMemberRole(DCC_Guild:guild, DCC_User:user, offset, &DCC_Role:role);
-* DCC_GetGuildMemberRoleCount(DCC_Guild:guild, DCC_User:user, &count);
-* DCC_HasGuildMemberRole(DCC_Guild:guild, DCC_User:user, DCC_Role:role, &bool:has_role);
-* DCC_GetGuildMemberStatus(DCC_Guild:guild, DCC_User:user, &DCC_UserPresenceStatus:status);
-* DCC_GetGuildChannel(DCC_Guild:guild, offset, &DCC_Channel:channel);
-* DCC_GetGuildChannelCount(DCC_Guild:guild, &count);
+* [DCC_GetGuildId](Natives-(Guilds)#DCC_GetGuildId)
+* [DCC_GetGuildName](Natives-(Guilds)#DCC_GetGuildName)
+* [DCC_GetGuildOwnerId](Natives-(Guilds)#DCC_GetGuildOwnerId)
+* [DCC_GetGuildRole](Natives-(Guilds)#DCC_GetGuildRole)
+* [DCC_GetGuildRoleCount](Natives-(Guilds)#DCC_GetGuildRoleCount)
+* [DCC_GetGuildMember](Natives-(Guilds)#DCC_GetGuildMember)
+* [DCC_GetGuildMemberCount](Natives-(Guilds)#DCC_GetGuildMemberCount)
+* [DCC_GetGuildMemberNickname](Natives-(Guilds)#DCC_GetGuildMemberNickname)
+* [DCC_GetGuildMemberRole](Natives-(Guilds)#DCC_GetGuildMemberRole)
+* [DCC_GetGuildMemberRoleCount](Natives-(Guilds)#DCC_GetGuildMemberRoleCount)
+* [DCC_HasGuildMemberRole](Natives-(Guilds)#DCC_HasGuildMemberRole)
+* [DCC_GetGuildMemberStatus](Natives-(Guilds)#DCC_GetGuildMemberStatus)
+* [DCC_GetGuildChannel](Natives-(Guilds)#DCC_GetGuildChannel)
+* [DCC_GetGuildChannelCount](Natives-(Guilds)#DCC_GetGuildChannelCount)
