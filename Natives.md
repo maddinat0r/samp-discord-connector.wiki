@@ -1,16 +1,16 @@
 [Home](Home) ▸ **Natives**
 
 ## [Channels](Natives-(Channels))
-* DCC_Channel:DCC_FindChannelByName(const channel_name[]);
-* DCC_Channel:DCC_FindChannelById(const channel_id[]);
+* [DCC_Channel:DCC_FindChannelByName](Natives-(Channels)#DCC_Channel:DCC_FindChannelByName)
+* [DCC_Channel:DCC_FindChannelById](Natives-(Channels)#DCC_Channel:DCC_FindChannelById)
 
-* DCC_GetChannelId(DCC_Channel:channel, dest[], max_size = sizeof dest);
-* DCC_GetChannelType(DCC_Channel:channel, &DCC_ChannelType:type);
-* DCC_GetChannelGuild(DCC_Channel:channel, &DCC_Guild:guild);
-* DCC_GetChannelName(DCC_Channel:channel, dest[], max_size = sizeof dest);
-* DCC_GetChannelTopic(DCC_Channel:channel, dest[], max_size = sizeof dest);
+* [DCC_GetChannelId](Natives-(Channels)#DCC_GetChannelType)
+* [DCC_GetChannelType](Natives-(Channels)#DCC_GetChannelType)
+* [DCC_GetChannelGuild](Natives-(Channels)#DCC_GetChannelGuild)
+* [DCC_GetChannelName](Natives-(Channels)#DCC_GetChannelName)
+* [DCC_GetChannelTopic](Natives-(Channels)#DCC_GetChannelTopic)
 
-* DCC_SendChannelMessage(DCC_Channel:channel, const message[]);
+* [DCC_SendChannelMessage](Natives-(Channels)#DCC_SendChannelMessage)
 
 ## [Users](Natives-(Users))
 * DCC_User:DCC_FindUserByName(const user_name[], const user_discriminator[]);
