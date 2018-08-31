@@ -1,8 +1,8 @@
 [Home](Home) ▸ **Natives**
 
 ## [Channels](Natives-(Channels))
-* [DCC_Channel:DCC_FindChannelByName](Natives-(Channels)#DCC_Channel:DCC_FindChannelByName)
-* [DCC_Channel:DCC_FindChannelById](Natives-(Channels)#DCC_Channel:DCC_FindChannelById)
+* [DCC_FindChannelByName](Natives-(Channels)#DCC_Channel:DCC_FindChannelByName)
+* [DCC_FindChannelById](Natives-(Channels)#DCC_Channel:DCC_FindChannelById)
 * [DCC_GetChannelId](Natives-(Channels)#DCC_GetChannelType)
 * [DCC_GetChannelType](Natives-(Channels)#DCC_GetChannelType)
 * [DCC_GetChannelGuild](Natives-(Channels)#DCC_GetChannelGuild)
@@ -21,21 +21,18 @@
 * [DCC_IsUserVerified](Natives-(Users)#DCC_IsUserVerified)
 
 ## [Roles](Natives-(Roles))
-* DCC_Role:DCC_FindRoleById
-
-* DCC_GetRoleId(DCC_Role:role, dest[], max_size = sizeof dest);
-* DCC_GetRoleName(DCC_Role:role, dest[], max_size = sizeof dest);
-* DCC_GetRoleColor(DCC_Role:role, &color);
-stock DCC_GetRoleColour(DCC_Role:role, &colour) // for our British mates
-	return DCC_GetRoleColor(role, colour);
-* DCC_GetRolePermissions(DCC_Role:role, &perm_high, &perm_low); // 64 bit integer
-* DCC_IsRoleHoist(DCC_Role:role, &bool:is_hoist);
-* DCC_IsRoleMentionable(DCC_Role:role, &bool:is_mentionable);
+* [DCC_FindRoleById]#DCC_FindRoleById)
+* [DCC_GetRoleId]#DCC_GetRoleId)
+* [DCC_GetRoleName]#DCC_GetRoleName)
+* [DCC_GetRoleColor]#DCC_GetRoleColor)
+* [DCC_GetRoleColour]#DCC_GetRoleColour)
+* [DCC_GetRolePermissions]#DCC_GetRolePermissions)
+* [DCC_IsRoleHoist]#DCC_IsRoleHoist)
+* [DCC_IsRoleMentionable]#DCC_IsRoleMentionable)
 
 ## [Guilds](Natives-(Guilds))
-* DCC_Guild:DCC_FindGuildByName(const guild_name[]);
-* DCC_Guild:DCC_FindGuildById(const guild_id[]);
-
+* [DCC_FindGuildByName](Natives-(Guilds)#DCC_FindGuildByName)
+* [DCC_FindGuildById](Natives-(Guilds)#DCC_FindGuildById)
 * DCC_GetGuildId(DCC_Guild:guild, dest[], max_size = sizeof dest);
 * DCC_GetGuildName(DCC_Guild:guild, dest[], max_size = sizeof dest);
 * DCC_GetGuildOwnerId(DCC_Guild:guild, dest[], max_size = sizeof dest);
