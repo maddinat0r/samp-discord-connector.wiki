@@ -8,6 +8,9 @@
 * [DCC_GetChannelGuild](Natives-(Channels)#DCC_GetChannelGuild)
 * [DCC_GetChannelName](Natives-(Channels)#DCC_GetChannelName)
 * [DCC_GetChannelTopic](Natives-(Channels)#DCC_GetChannelTopic)
+* [DCC_GetChannelPosition](Natives-(Channels)#DCC_GetChannelPosition)
+* [DCC_IsChannelNsfw](Natives-(Channels)#DCC_IsChannelNsfw)
+* [DCC_GetChannelParentCategory](Natives-(Channels)#DCC_GetChannelParentCategory)
 * [DCC_SendChannelMessage](Natives-(Channels)#DCC_SendChannelMessage)
 
 ## [Users](Natives-(Users))
