@@ -23,12 +23,13 @@
 * [DCC_IsUserVerified](Natives-(Users)#DCC_IsUserVerified)
 
 ## [Roles](Natives-(Roles))
+* [DCC_FindRoleByName](Natives-(Roles)#DCC_FindRoleByName)
 * [DCC_FindRoleById](Natives-(Roles)#DCC_FindRoleById)
 * [DCC_GetRoleId](Natives-(Roles)#DCC_GetRoleId)
 * [DCC_GetRoleName](Natives-(Roles)#DCC_GetRoleName)
 * [DCC_GetRoleColor](Natives-(Roles)#DCC_GetRoleColor)
-* [DCC_GetRoleColour](Natives-(Roles)#DCC_GetRoleColour)
 * [DCC_GetRolePermissions](Natives-(Roles)#DCC_GetRolePermissions)
+* [DCC_GetRolePosition](Natives-(Roles)#DCC_GetRolePosition)
 * [DCC_IsRoleHoist](Natives-(Roles)#DCC_IsRoleHoist)
 * [DCC_IsRoleMentionable](Natives-(Roles)#DCC_IsRoleMentionable)
 
