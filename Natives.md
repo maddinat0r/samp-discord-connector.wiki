@@ -19,7 +19,6 @@
 * [DCC_GetUserId](Natives-(Users)#DCC_GetUserId)
 * [DCC_GetUserName](Natives-(Users)#DCC_GetUserName)
 * [DCC_GetUserDiscriminator](Natives-(Users)#DCC_GetUserDiscriminator)
-* [DCC_GetUserEmail](Natives-(Users)#DCC_GetUserEmail)
 * [DCC_IsUserBot](Natives-(Users)#DCC_IsUserBot)
 * [DCC_IsUserVerified](Natives-(Users)#DCC_IsUserVerified)
 
