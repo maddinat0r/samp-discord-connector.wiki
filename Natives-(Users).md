@@ -16,17 +16,17 @@
 
 ### DCC_GetUserId
 
-- Usage: `DCC_GetUserId(DCC_User:user, dest[DCC_ID_SIZE], max_size = DCC_ID_SIZE)`, where `user` is the internal id for the given user, `dest` is an where the Discord ID will be stored as text, and `max_size` is the size of the given string.
+- Usage: `DCC_GetUserId(DCC_User:user, dest[DCC_ID_SIZE], max_size = DCC_ID_SIZE)`, where `user` is the internal id for the given user, `dest` is an array where the Discord ID will be stored as text, and `max_size` is the size of the given string.
 - Returns: (?) Relevant data is stored in the given parameter.
 
 ### DCC_GetUserName
 
-- Usage: `DCC_GetUserName(DCC_User:user, dest[], max_size = DCC_ID_SIZE)`, where `user` is the internal id for the given user, `dest` is an where the Discord username will be stored, and `max_size` is the size of the given string.
+- Usage: `DCC_GetUserName(DCC_User:user, dest[DCC_USERNAME_SIZE], max_size = sizeof dest)`, where `user` is the internal id for the given user, `dest` is an array where the Discord username will be stored, and `max_size` is the size of the given string.
 - Returns: (?) Relevant data is stored in the given parameter.
 
 ### DCC_GetUserDiscriminator
 
-- Usage: `DCC_GetUserDiscriminator(DCC_User:user, dest[], max_size = DCC_ID_SIZE)`, where `user` is the internal id for the given user, `dest` is an where the Discord discriminator will be stored as text, and `max_size` is the size of the given string.
+- Usage: `DCC_GetUserDiscriminator(DCC_User:user, dest[], max_size = DCC_ID_SIZE)`, where `user` is the internal id for the given user, `dest` is an array where the Discord discriminator will be stored as text, and `max_size` is the size of the given string.
 - Returns: (?) Relevant data is stored in the given parameter.
 
 ### DCC_IsUserBot
